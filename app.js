@@ -1,6 +1,6 @@
 const API="https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=30&page=1&sparkline=false&price_change_percentage=24h";
 // Set this to the URL of your deployed Cloudflare Worker. Never put the Gemini key here.
-const AI_ENDPOINT="https://YOUR-WORKER-NAME.YOUR-SUBDOMAIN.workers.dev/analyze";
+const AI_ENDPOINT="https://cryptiq-ai.neymaerhan.workers.dev/analyze";
 const $=s=>document.querySelector(s);
 let coins=[],filter="all",query="",favorites=JSON.parse(localStorage.getItem("cryptiq-favs")||"[]");
 const money=n=>{if(n==null)return "—";return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:n<1?6:2}).format(n)};
