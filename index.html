@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="CRYPTIQ - Kripto piyasasını takip et.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>CRYPTIQ — Crypto Intelligence</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">C</span><span>CRYPT<span class="accent">IQ</span></span></a>
+      <div class="live"><i></i> CANLI PİYASA</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">MARKET INTELLIGENCE / 01</p>
+        <h1>Piyasayı oku.<br><span class="muted">Hareketi yakala.</span></h1>
+        <p class="sub">Kripto piyasasının nabzı, tek ekranda.</p>
+      </section>
+
+      <section class="market-overview">
+        <div class="section-head"><div><p class="eyebrow">GENEL GÖRÜNÜM</p><h2>Piyasa özeti</h2></div><span id="updated" class="small">Veri bekleniyor</span></div>
+        <div class="overview-grid">
+          <article class="stat-card"><span>Takip edilen varlık</span><strong id="asset-count">—</strong></article>
+          <article class="stat-card"><span>Yükselenler</span><strong id="up-count" class="positive">—</strong></article>
+          <article class="stat-card"><span>Düşenler</span><strong id="down-count" class="negative">—</strong></article>
+        </div>
+      </section>
+
+      <section class="insight-card">
+        <div class="insight-title"><span class="spark">✳</span><div><p class="eyebrow">CRYPTIQ SIGNAL</p><h2>Piyasa notu</h2></div><span class="tag">BETA</span></div>
+        <p id="insight">Piyasa verileri alındığında kısa görünüm burada oluşturulacak.</p>
+        <small>Bu bölüm fiyat değişimlerine dayalı otomatik özettir; yatırım tavsiyesi değildir.</small>
+      </section>
+
+      <section class="assets-section">
+        <div class="section-head"><div><p class="eyebrow">LIVE DATA</p><h2>Piyasalar</h2></div><button id="refresh" class="refresh" aria-label="Yenile">↻</button></div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Coin ara..." autocomplete="off"></label>
+        <div class="filters" role="group" aria-label="Varlık filtresi">
+          <button class="filter active" data-filter="all">Tümü</button>
+          <button class="filter" data-filter="gainers">Yükselenler</button>
+          <button class="filter" data-filter="losers">Düşenler</button>
+          <button class="filter" data-filter="favorites">★ Favoriler</button>
+        </div>
+        <div class="table-head"><span>VARLIK</span><span>FİYAT / 24S</span></div>
+        <div id="coin-list" class="coin-list"><div class="loading">Piyasa verileri yükleniyor<span>...</span></div></div>
+      </section>
+    </main>
+
+    <footer><span>CRYPTIQ <b>v1.0</b></span><span>DATA · PUBLIC MARKET API</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
