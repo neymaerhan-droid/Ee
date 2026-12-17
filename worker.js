@@ -1,3 +1,4 @@
+// Redeploy: refresh Worker runtime configuration
 const cors = {
   "Access-Control-Allow-Origin": "https://neymaerhan-droid.github.io",
   "Access-Control-Allow-Methods": "POST, OPTIONS",
